@@ -1,0 +1,27 @@
+import torch
+
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+SEED = 1337
+
+SRC_LANG = "en"
+TGT_LANG = "fr"
+
+MAX_SEQ_LEN = 128
+VOCAB_SIZE = 8000
+
+BATCH_SIZE = 64
+N_EMBD = 256
+N_HEAD = 8
+N_LAYERS = 4
+DROPOUT = 0.1
+LEARNING_RATE = 3e-4
+MAX_ITERS = 5000
+EVAL_INTERVAL = 500
+EVAL_ITERS = 200
+WARMUP_STEPS = 400
+
+CHECKPOINT_DIR = "checkpoints"
+DATA_DIR = "data"
+BEAM_WIDTH = 3
+GRADIENT_CLIP = 1.0
+WEIGHT_DECAY = 0.01
